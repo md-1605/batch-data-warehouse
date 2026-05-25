@@ -1,0 +1,201 @@
+product_id,name,category,price,stock
+P0001,Books_Product_1,Books,1157.79,291
+P0002,Clothing_Product_2,Clothing,2501.51,335
+P0003,Beauty_Product_3,Beauty,1694.45,390
+P0004,Home & Kitchen_Product_4,Home & Kitchen,4832.88,328
+P0005,Beauty_Product_5,Beauty,2458.07,86
+P0006,Beauty_Product_6,Beauty,3976.93,86
+P0007,Clothing_Product_7,Clothing,3604.36,250
+P0008,Clothing_Product_8,Clothing,4585.33,277
+P0009,Beauty_Product_9,Beauty,4786.61,268
+P0010,Electronics_Product_10,Electronics,4196.95,38
+P0011,Beauty_Product_11,Beauty,252.09,3
+P0012,Home & Kitchen_Product_12,Home & Kitchen,696.08,322
+P0013,Clothing_Product_13,Clothing,349.16,77
+P0014,Electronics_Product_14,Electronics,1101.41,233
+P0015,Books_Product_15,Books,311.65,326
+P0016,Beauty_Product_16,Beauty,4670.18,467
+P0017,Home & Kitchen_Product_17,Home & Kitchen,3299.83,8
+P0018,Electronics_Product_18,Electronics,2665.74,210
+P0019,Electronics_Product_19,Electronics,93.46,369
+P0020,Books_Product_20,Books,2683.33,146
+P0021,Electronics_Product_21,Electronics,2516.06,357
+P0022,Beauty_Product_22,Beauty,2158.56,481
+P0023,Clothing_Product_23,Clothing,544.01,49
+P0024,Sports_Product_24,Sports,753.0,98
+P0025,Sports_Product_25,Sports,2637.02,417
+P0026,Books_Product_26,Books,1343.95,203
+P0027,Electronics_Product_27,Electronics,1871.53,207
+P0028,Home & Kitchen_Product_28,Home & Kitchen,2829.36,356
+P0029,Clothing_Product_29,Clothing,1506.87,423
+P0030,Electronics_Product_30,Electronics,3272.14,439
+P0031,Beauty_Product_31,Beauty,3800.33,47
+P0032,Home & Kitchen_Product_32,Home & Kitchen,1902.53,282
+P0033,Home & Kitchen_Product_33,Home & Kitchen,290.01,4
+P0034,Beauty_Product_34,Beauty,865.2,255
+P0035,Home & Kitchen_Product_35,Home & Kitchen,3228.09,169
+P0036,Sports_Product_36,Sports,4886.87,498
+P0037,Electronics_Product_37,Electronics,4475.01,470
+P0038,Electronics_Product_38,Electronics,1156.53,461
+P0039,Beauty_Product_39,Beauty,4438.9,243
+P0040,Books_Product_40,Books,242.34,38
+P0041,Beauty_Product_41,Beauty,4628.67,460
+P0042,Sports_Product_42,Sports,2821.91,16
+P0043,Clothing_Product_43,Clothing,4644.54,161
+P0044,Electronics_Product_44,Electronics,4807.73,300
+P0045,Clothing_Product_45,Clothing,3763.75,364
+P0046,Home & Kitchen_Product_46,Home & Kitchen,4645.09,153
+P0047,Clothing_Product_47,Clothing,2824.15,290
+P0048,Home & Kitchen_Product_48,Home & Kitchen,3388.4,276
+P0049,Books_Product_49,Books,1925.39,378
+P0050,Clothing_Product_50,Clothing,3954.59,352
+P0051,Beauty_Product_51,Beauty,401.35,381
+P0052,Books_Product_52,Books,277.95,223
+P0053,Clothing_Product_53,Clothing,4194.99,174
+P0054,Sports_Product_54,Sports,3847.34,488
+P0055,Sports_Product_55,Sports,1989.55,396
+P0056,Books_Product_56,Books,157.83,139
+P0057,Home & Kitchen_Product_57,Home & Kitchen,2458.11,182
+P0058,Sports_Product_58,Sports,4706.3,221
+P0059,Clothing_Product_59,Clothing,3401.68,338
+P0060,Home & Kitchen_Product_60,Home & Kitchen,437.61,316
+P0061,Books_Product_61,Books,3992.3,365
+P0062,Electronics_Product_62,Electronics,419.37,78
+P0063,Home & Kitchen_Product_63,Home & Kitchen,3561.27,324
+P0064,Clothing_Product_64,Clothing,3700.88,162
+P0065,Books_Product_65,Books,541.69,2
+P0066,Books_Product_66,Books,2229.23,389
+P0067,Books_Product_67,Books,520.13,44
+P0068,Clothing_Product_68,Clothing,2160.59,285
+P0069,Sports_Product_69,Sports,2567.08,52
+P0070,Electronics_Product_70,Electronics,457.2,283
+P0071,Electronics_Product_71,Electronics,2988.65,401
+P0072,Books_Product_72,Books,4319.95,6
+P0073,Books_Product_73,Books,2074.91,398
+P0074,Electronics_Product_74,Electronics,3626.97,286
+P0075,Clothing_Product_75,Clothing,2864.08,86
+P0076,Beauty_Product_76,Beauty,1909.85,71
+P0077,Books_Product_77,Books,1512.65,252
+P0078,Clothing_Product_78,Clothing,325.7,222
+P0079,Books_Product_79,Books,2111.3,247
+P0080,Electronics_Product_80,Electronics,1812.01,483
+P0081,Clothing_Product_81,Clothing,3607.29,253
+P0082,Sports_Product_82,Sports,3087.18,234
+P0083,Electronics_Product_83,Electronics,686.09,3
+P0084,Home & Kitchen_Product_84,Home & Kitchen,1667.76,317
+P0085,Home & Kitchen_Product_85,Home & Kitchen,4022.34,168
+P0086,Home & Kitchen_Product_86,Home & Kitchen,1680.33,417
+P0087,Beauty_Product_87,Beauty,4871.38,69
+P0088,Books_Product_88,Books,1610.12,485
+P0089,Beauty_Product_89,Beauty,1012.25,160
+P0090,Clothing_Product_90,Clothing,4823.23,495
+P0091,Books_Product_91,Books,1464.33,355
+P0092,Beauty_Product_92,Beauty,2460.13,294
+P0093,Clothing_Product_93,Clothing,1636.17,143
+P0094,Home & Kitchen_Product_94,Home & Kitchen,1831.43,477
+P0095,Sports_Product_95,Sports,1007.0,279
+P0096,Clothing_Product_96,Clothing,3411.75,281
+P0097,Electronics_Product_97,Electronics,4765.49,236
+P0098,Beauty_Product_98,Beauty,1056.15,408
+P0099,Books_Product_99,Books,4158.1,35
+P0100,Home & Kitchen_Product_100,Home & Kitchen,3368.16,71
+P0101,Beauty_Product_101,Beauty,1521.13,129
+P0102,Beauty_Product_102,Beauty,779.17,216
+P0103,Home & Kitchen_Product_103,Home & Kitchen,379.09,306
+P0104,Home & Kitchen_Product_104,Home & Kitchen,2915.4,273
+P0105,Sports_Product_105,Sports,4618.24,445
+P0106,Beauty_Product_106,Beauty,2097.32,18
+P0107,Books_Product_107,Books,3511.16,415
+P0108,Sports_Product_108,Sports,2973.16,468
+P0109,Electronics_Product_109,Electronics,555.75,127
+P0110,Beauty_Product_110,Beauty,3326.82,85
+P0111,Beauty_Product_111,Beauty,3067.26,288
+P0112,Beauty_Product_112,Beauty,3390.58,204
+P0113,Books_Product_113,Books,4828.93,220
+P0114,Electronics_Product_114,Electronics,62.63,132
+P0115,Clothing_Product_115,Clothing,2558.27,265
+P0116,Sports_Product_116,Sports,2906.79,294
+P0117,Clothing_Product_117,Clothing,2234.43,200
+P0118,Home & Kitchen_Product_118,Home & Kitchen,3863.99,301
+P0119,Beauty_Product_119,Beauty,2507.32,176
+P0120,Electronics_Product_120,Electronics,2419.03,151
+P0121,Home & Kitchen_Product_121,Home & Kitchen,4603.53,43
+P0122,Electronics_Product_122,Electronics,4158.28,373
+P0123,Clothing_Product_123,Clothing,1748.16,175
+P0124,Home & Kitchen_Product_124,Home & Kitchen,3923.51,266
+P0125,Home & Kitchen_Product_125,Home & Kitchen,1748.02,49
+P0126,Home & Kitchen_Product_126,Home & Kitchen,3612.75,231
+P0127,Books_Product_127,Books,345.2,22
+P0128,Beauty_Product_128,Beauty,584.28,434
+P0129,Books_Product_129,Books,3243.37,346
+P0130,Clothing_Product_130,Clothing,4650.31,379
+P0131,Clothing_Product_131,Clothing,2584.81,282
+P0132,Clothing_Product_132,Clothing,1661.64,218
+P0133,Home & Kitchen_Product_133,Home & Kitchen,1166.96,207
+P0134,Beauty_Product_134,Beauty,930.41,327
+P0135,Beauty_Product_135,Beauty,2166.35,14
+P0136,Beauty_Product_136,Beauty,3074.39,101
+P0137,Home & Kitchen_Product_137,Home & Kitchen,2965.09,199
+P0138,Electronics_Product_138,Electronics,3526.63,105
+P0139,Books_Product_139,Books,3764.1,414
+P0140,Electronics_Product_140,Electronics,2890.97,409
+P0141,Sports_Product_141,Sports,942.93,166
+P0142,Clothing_Product_142,Clothing,2293.18,134
+P0143,Beauty_Product_143,Beauty,4314.56,270
+P0144,Beauty_Product_144,Beauty,1573.89,198
+P0145,Sports_Product_145,Sports,1968.79,58
+P0146,Books_Product_146,Books,1766.4,234
+P0147,Sports_Product_147,Sports,870.91,344
+P0148,Beauty_Product_148,Beauty,4005.06,470
+P0149,Sports_Product_149,Sports,2954.94,344
+P0150,Clothing_Product_150,Clothing,1572.8,122
+P0151,Books_Product_151,Books,593.58,191
+P0152,Beauty_Product_152,Beauty,715.38,198
+P0153,Home & Kitchen_Product_153,Home & Kitchen,2986.16,294
+P0154,Home & Kitchen_Product_154,Home & Kitchen,2120.96,249
+P0155,Beauty_Product_155,Beauty,2691.52,470
+P0156,Beauty_Product_156,Beauty,4654.17,88
+P0157,Sports_Product_157,Sports,842.66,147
+P0158,Clothing_Product_158,Clothing,943.62,431
+P0159,Home & Kitchen_Product_159,Home & Kitchen,3100.86,443
+P0160,Books_Product_160,Books,4759.69,248
+P0161,Clothing_Product_161,Clothing,983.69,196
+P0162,Sports_Product_162,Sports,2532.14,253
+P0163,Home & Kitchen_Product_163,Home & Kitchen,3426.64,212
+P0164,Beauty_Product_164,Beauty,4201.06,250
+P0165,Clothing_Product_165,Clothing,422.53,15
+P0166,Clothing_Product_166,Clothing,1467.53,140
+P0167,Clothing_Product_167,Clothing,2692.67,86
+P0168,Home & Kitchen_Product_168,Home & Kitchen,2832.6,395
+P0169,Home & Kitchen_Product_169,Home & Kitchen,2753.13,57
+P0170,Sports_Product_170,Sports,579.89,396
+P0171,Sports_Product_171,Sports,4118.18,187
+P0172,Sports_Product_172,Sports,4114.83,21
+P0173,Beauty_Product_173,Beauty,2212.42,111
+P0174,Home & Kitchen_Product_174,Home & Kitchen,521.06,424
+P0175,Beauty_Product_175,Beauty,3759.21,152
+P0176,Electronics_Product_176,Electronics,2254.16,178
+P0177,Electronics_Product_177,Electronics,2200.96,60
+P0178,Clothing_Product_178,Clothing,1057.29,377
+P0179,Sports_Product_179,Sports,3448.78,440
+P0180,Beauty_Product_180,Beauty,3055.21,219
+P0181,Clothing_Product_181,Clothing,3084.59,401
+P0182,Clothing_Product_182,Clothing,4069.51,412
+P0183,Electronics_Product_183,Electronics,2854.67,272
+P0184,Books_Product_184,Books,2988.32,86
+P0185,Books_Product_185,Books,4895.21,149
+P0186,Books_Product_186,Books,2867.95,487
+P0187,Sports_Product_187,Sports,4927.59,347
+P0188,Electronics_Product_188,Electronics,686.59,384
+P0189,Home & Kitchen_Product_189,Home & Kitchen,4594.66,141
+P0190,Beauty_Product_190,Beauty,643.17,443
+P0191,Clothing_Product_191,Clothing,1255.89,364
+P0192,Books_Product_192,Books,4144.12,389
+P0193,Beauty_Product_193,Beauty,1969.58,72
+P0194,Sports_Product_194,Sports,3165.69,321
+P0195,Home & Kitchen_Product_195,Home & Kitchen,1882.11,38
+P0196,Beauty_Product_196,Beauty,3975.05,393
+P0197,Electronics_Product_197,Electronics,2020.23,383
+P0198,Books_Product_198,Books,3476.57,449
+P0199,Books_Product_199,Books,2278.93,249
+P0200,Books_Product_200,Books,2913.96,444
