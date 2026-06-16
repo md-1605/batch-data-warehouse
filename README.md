@@ -122,8 +122,7 @@ python etl/spark_etl_job.py
 
 ## Author
 
-**Santhosh Ekambaram**
-M.S. Computer Science, Illinois Institute of Technology, Chicago
+Mohamed Bilal
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/santhosh-ekambaram-1457241a2)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github)](https://github.com/santhosh02072k)
+https://www.linkedin.com/in/mohamed-bilal-7448241b0
+https://github.com/md-1605
